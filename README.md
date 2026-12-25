@@ -1,1 +1,3 @@
 # becoming-app
+
+Fichiers chiffrés.
